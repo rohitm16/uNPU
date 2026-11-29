@@ -267,8 +267,8 @@ The academic ASIC prototype was implemented through GDSII streamout. Final routi
 
 ## Contributions & Limitations
 
-- **Primary Individual Contributions (Group 9, Academic Project 2):** Architecture and RTL design of [`rtl/unpu_dma_engine.v`](rtl/unpu_dma_engine.v), 7-state FSM (`S_IDLE`..`S_DONE`), SRAM address generation and bounds checking, valid-ready handshaking, operand loading, computation synchronization (`S_FLUSH`), result writeback (`S_DRAIN`), and front-end integration coordination. Team verification, systolic array, synthesis, and physical design work was shared across Group 9 (teammate names pending owner review).
-- **Future Work (Not Currently Implemented):** Configurable dimensions/`MATRIX_CFG` tiling, signed `INT8` arithmetic, programmable output scaling/ReLU, parameterized `TIMEOUT_CYCLES > 256` width fix, code-coverage/gate-level SDF verification, and full PD routing/DRC/signoff closure. See [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
+- **Primary Individual Contributions (Group 9, Academic Project 2):** Architecture and RTL design of [`rtl/unpu_dma_engine.v`](rtl/unpu_dma_engine.v), 7-state FSM (`S_IDLE`..`S_DONE`), SRAM address generation and bounds checking, valid-ready handshaking, operand loading, computation synchronization (`S_FLUSH`), result writeback (`S_DRAIN`), and front-end integration coordination.
+- **Future Work (Not Currently Implemented):** Configurable dimensions/`MATRIX_CFG` tiling, signed `INT8` arithmetic, programmable output scaling/ReLU, code-coverage/gate-level SDF verification, and full PD routing/DRC/signoff closure. See [`docs/KNOWN_LIMITATIONS.md`](docs/KNOWN_LIMITATIONS.md).
 
 ## Documentation Navigation
 

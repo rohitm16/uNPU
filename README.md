@@ -8,6 +8,7 @@
 ![Verification](https://img.shields.io/badge/RTL%20Verification-85%2F85%20Checks%20Passed-15803D)
 ![ASIC Synth](https://img.shields.io/badge/ASIC%20Synthesis-SCL%20180%20nm%2060%20MHz-2563EB)
 ![PD Status](https://img.shields.io/badge/Physical%20Design-GDSII%20Prototype-B45309)
+[![RTL Verification](https://github.com/rohitm16/uNPU/actions/workflows/rtl-verification.yml/badge.svg)](https://github.com/rohitm16/uNPU/actions/workflows/rtl-verification.yml)
 
 A standalone, memory-mapped matrix-multiplication hardware accelerator (`npu_top`) designed for a RISC-V 180 nm IP-validation SoC.
 

@@ -1,0 +1,38 @@
+name: RTL Verification
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-rtl:
+    name: Icarus Verilog Regression (9 Testbenches)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends iverilog
+
+      - name: Report simulator version
+        run: |
+          iverilog -V
+          vvp -V
+
+      - name: Execute all 9 RTL testbenches
+        run: |
+          bash verification/scripts/run_sim.sh --test all --sim iverilog --timeout 120

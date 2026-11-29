@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 540" width="1180" height="540" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="4" y="4" width="1172" height="532" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="590" y="38" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">Micro-NPU RTL-to-GDSII Flow &amp; Physical Signoff Status</text>
+  <text x="590" y="60" text-anchor="middle" font-size="13" fill="#475569">Front-End Verified (Icarus Verilog 12.0)  |  ASIC Synthesis (DC T-2022.03-SP5)  |  PD Prototype (ICC2 U-2022.12-SP3)</text>
+
+  <!-- ROW 1: Front-End & Placement (5 boxes: x=26, 256, 486, 716, 946; width=204) -->
+  <!-- 1. RTL Design -->
+  <rect x="26" y="88" width="204" height="118" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/>
+  <text x="128" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#14532D">1. RTL Design</text>
+  <line x1="38" y1="124" x2="218" y2="124" stroke="#86EFAC" stroke-width="1"/>
+  <text x="128" y="144" text-anchor="middle" font-size="11.5" fill="#1E293B">7 Canonical Verilog Files</text>
+  <text x="128" y="162" text-anchor="middle" font-size="11" fill="#1E293B">8 Modules (npu_top wrapper)</text>
+  <text x="128" y="180" text-anchor="middle" font-size="11" fill="#15803D" font-weight="600">4×4 UINT8 Weight-Stationary</text>
+  <text x="128" y="196" text-anchor="middle" font-size="10.5" fill="#475569">Status: Canonical Preserved</text>
+
+  <!-- 2. Functional Verification -->
+  <rect x="256" y="88" width="204" height="118" rx="8" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/>
+  <text x="358" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#14532D">2. Functional Verif.</text>
+  <line x1="268" y1="124" x2="448" y2="124" stroke="#86EFAC" stroke-width="1"/>
+  <text x="358" y="144" text-anchor="middle" font-size="11.5" fill="#1E293B">9 Testbenches (85/85 Checks)</text>
+  <text x="358" y="162" text-anchor="middle" font-size="11" fill="#1E293B">Icarus Verilog 12.0: 9/9 PASS</text>
+  <text x="358" y="180" text-anchor="middle" font-size="11" fill="#15803D" font-weight="600">0 Compile Warnings / 0 Fails</text>
+  <text x="358" y="196" text-anchor="middle" font-size="10.5" fill="#475569">Fresh Verified (2026-11-29)</text>
+
+  <!-- 3. Logic Synthesis -->
+  <rect x="486" y="88" width="204" height="118" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="588" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">3. Logic Synthesis</text>
+  <line x1="498" y1="124" x2="678" y2="124" stroke="#93C5FD" stroke-width="1"/>
+  <text x="588" y="144" text-anchor="middle" font-size="11.5" fill="#1E293B">60 MHz / 16.67 ns (4M1L)</text>
+  <text x="588" y="162" text-anchor="middle" font-size="11" fill="#1E293B">Nov 26: 5,850 cells / 1.925 mW</text>
+  <text x="588" y="180" text-anchor="middle" font-size="11" fill="#1E40AF" font-weight="600">Setup 0.00 ns (FF +2.62 ns)</text>
+  <text x="588" y="196" text-anchor="middle" font-size="10.5" fill="#64748B">PD used Nov 1 (5,831 cells)</text>
+
+  <!-- 4. Floorplanning -->
+  <rect x="716" y="88" width="204" height="118" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="818" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">4. Floorplanning</text>
+  <line x1="728" y1="124" x2="908" y2="124" stroke="#93C5FD" stroke-width="1"/>
+  <text x="818" y="144" text-anchor="middle" font-size="11.5" fill="#1E293B">Die: 576.64 × 574.40 µm</text>
+  <text x="818" y="162" text-anchor="middle" font-size="11" fill="#1E293B">Core Area: 308,601.22 µm²</text>
+  <text x="818" y="180" text-anchor="middle" font-size="11" fill="#1E40AF">207 Signal Ports (Side 3)</text>
+  <text x="818" y="196" text-anchor="middle" font-size="10.5" fill="#475569">Baseline: Nov 1 (5,831 cells)</text>
+
+  <!-- 5. Power Planning -->
+  <rect x="946" y="88" width="204" height="118" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="1048" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">5. Power Planning</text>
+  <line x1="958" y1="124" x2="1138" y2="124" stroke="#93C5FD" stroke-width="1"/>
+  <text x="1048" y="144" text-anchor="middle" font-size="11.5" fill="#1E293B">VDD / VSS Rings &amp; Mesh</text>
+  <text x="1048" y="162" text-anchor="middle" font-size="11" fill="#1E293B">M1 Follow-Pin Rails</text>
+  <text x="1048" y="180" text-anchor="middle" font-size="11" fill="#1E40AF">0 PG DRC Errors</text>
+  <text x="1048" y="196" text-anchor="middle" font-size="10.5" fill="#B45309">(No EM / IR-drop analysis)</text>
+
+  <!-- Row 1 Arrows -->
+  <line x1="230" y1="147" x2="254" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="460" y1="147" x2="484" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="690" y1="147" x2="714" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="920" y1="147" x2="944" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Connector 5 -> 6 (down then right-to-left or snake: 5 drops down to 6 on right -> 10 on left, OR clean wrap around to left 6 -> right 10) -->
+  <path d="M 1048 206 L 1048 224 L 128 224 L 128 240" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- ROW 2: Placement -> GDSII (5 boxes left-to-right: 6, 7, 8, 9, 10) -->
+  <!-- 6. Placement -->
+  <rect x="26" y="242" width="204" height="118" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="128" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">6. Placement</text>
+  <line x1="38" y1="278" x2="218" y2="278" stroke="#93C5FD" stroke-width="1"/>
+  <text x="128" y="298" text-anchor="middle" font-size="11.5" fill="#1E293B">place_opt (5,696 cells)</text>
+  <text x="128" y="316" text-anchor="middle" font-size="11" fill="#1E293B">Utilization: 60.03%</text>
+  <text x="128" y="334" text-anchor="middle" font-size="11" fill="#1E40AF">Setup +0.61 ns / Hold 0.00 ns</text>
+  <text x="128" y="350" text-anchor="middle" font-size="10.5" fill="#475569">0 Legality Violations</text>
+
+  <!-- 7. CTS -->
+  <rect x="256" y="242" width="204" height="118" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="358" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">7. Clock Tree Synth.</text>
+  <line x1="268" y1="278" x2="448" y2="278" stroke="#93C5FD" stroke-width="1"/>
+  <text x="358" y="298" text-anchor="middle" font-size="11.5" fill="#1E293B">1,231 Sinks / 5 Levels</text>
+  <text x="358" y="316" text-anchor="middle" font-size="11" fill="#1E293B">SS Skew: 0.70 ns (Lat 1.23 ns)</text>
+  <text x="358" y="334" text-anchor="middle" font-size="11" fill="#1E40AF">FF Skew: 0.34 ns (Lat 0.57 ns)</text>
+  <text x="358" y="350" text-anchor="middle" font-size="10.5" fill="#475569">Setup +0.71 ns / Hold 0.00 ns</text>
+
+  <!-- 8. Routing -->
+  <rect x="486" y="242" width="204" height="118" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="588" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#78350F">8. Routing (Partial)</text>
+  <line x1="498" y1="278" x2="678" y2="278" stroke="#FCD34D" stroke-width="1"/>
+  <text x="588" y="298" text-anchor="middle" font-size="11.5" fill="#1E293B">5,735 cells / 60.96% util</text>
+  <text x="588" y="316" text-anchor="middle" font-size="11" font-weight="700" fill="#B91C1C">564 Route DRCs (350 shorts)</text>
+  <text x="588" y="334" text-anchor="middle" font-size="11" font-weight="600" fill="#B91C1C">0 Fillers / No Antenna Rules</text>
+  <text x="588" y="350" text-anchor="middle" font-size="10.5" fill="#92400E">1 max_transition violation</text>
+
+  <!-- 9. Parasitic Extraction -->
+  <rect x="716" y="242" width="204" height="118" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="818" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#78350F">9. Parasitic Extraction</text>
+  <line x1="728" y1="278" x2="908" y2="278" stroke="#FCD34D" stroke-width="1"/>
+  <text x="818" y="298" text-anchor="middle" font-size="11.5" fill="#1E293B">ICC2 TLU+ SPEF (SS/FF)</text>
+  <text x="818" y="316" text-anchor="middle" font-size="11" fill="#1E293B">Setup Slack: +0.68 ns (WNS 0)</text>
+  <text x="818" y="334" text-anchor="middle" font-size="11" fill="#1E293B">Hold Slack: 0.00 ns (MET)</text>
+  <text x="818" y="350" text-anchor="middle" font-size="10.5" fill="#B91C1C">(No PrimeTime STA / StarRC)</text>
+
+  <!-- 10. GDSII Streamout -->
+  <rect x="946" y="242" width="204" height="118" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="1048" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">10. GDSII Streamout</text>
+  <line x1="958" y1="278" x2="1138" y2="278" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="1048" y="298" text-anchor="middle" font-size="11.5" fill="#1E293B">npu_top.gds (9,297,920 B)</text>
+  <text x="1048" y="316" text-anchor="middle" font-size="11" font-weight="700" fill="#991B1B">Signoff Incomplete</text>
+  <text x="1048" y="334" text-anchor="middle" font-size="11" fill="#991B1B">No Calibre DRC or LVS</text>
+  <text x="1048" y="350" text-anchor="middle" font-size="10.5" fill="#991B1B">Prototype Only</text>
+
+  <!-- Row 2 Arrows -->
+  <line x1="230" y1="301" x2="254" y2="301" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="460" y1="301" x2="484" y2="301" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="690" y1="301" x2="714" y2="301" stroke="#B45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="920" y1="301" x2="944" y2="301" stroke="#B45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Bottom Signoff Warning Callout Box -->
+  <rect x="26" y="388" width="1124" height="114" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="48" y="416" font-size="15" font-weight="700" fill="#991B1B">PHYSICAL SIGNOFF INCOMPLETE — ACADEMIC PROTOTYPE (NOT TAPEOUT-READY / NOT FABRICATED / NOT SIGNOFF-CLEAN)</text>
+  <line x1="46" y1="426" x2="1130" y2="426" stroke="#FCA5A5" stroke-width="1"/>
+  <text x="48" y="448" font-size="12" fill="#1E293B">• Recorded GDSII contains <tspan font-weight="700" fill="#991B1B">564 routing DRC violations (350 shorts)</tspan>, <tspan font-weight="700" fill="#991B1B">217 pre-route CR-035 blockage errors</tspan>, <tspan font-weight="700" fill="#991B1B">0 inserted filler cells</tspan>, and <tspan font-weight="700" fill="#991B1B">1 max_transition violation</tspan>.</text>
+  <text x="48" y="469" font-size="12" fill="#1E293B">• Recorded flow had <tspan font-weight="700">no active antenna rules</tspan>, <tspan font-weight="700">no independent Calibre DRC/LVS</tspan>, <tspan font-weight="700">no PrimeTime STA</tspan>, and <tspan font-weight="700">no EM/IR analysis</tspan>.</text>
+  <text x="48" y="490" font-size="12" fill="#1E293B">• ICC2 consumed the <tspan font-weight="700">November 1 (5,831-cell)</tspan> baseline rather than the <tspan font-weight="700">November 26 (5,850-cell)</tspan> netlist; current scripts reflect post-run edits.</text>
+
+  <!-- Footer -->
+  <text x="590" y="522" text-anchor="middle" font-size="11.5" fill="#64748B">Sources: verification/results/VERIFICATION_SUMMARY.md, synthesis/results/SYNTHESIS_SUMMARY.md, physical_design/results/IMPLEMENTATION_SUMMARY.md</text>
+</svg>

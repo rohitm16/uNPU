@@ -1,0 +1,83 @@
+# ==============================================================================
+# Micro-NPU (uNPU / npu_top) — Strict Publication & Build Exclusions
+# Note: Do NOT globally ignore *.v because canonical RTL and testbenches live in
+#       rtl/*.v and verification/tb/*.v. Ignore only synthesized/routed netlists.
+# ==============================================================================
+
+# Verification temporary build & waveform artifacts
+verification/build/
+xsim.dir/
+*.vvp
+*.vcd
+*.fst
+*.wdb
+*.wlf
+*.pb
+*.jou
+*.str
+*.os
+*.sim/
+webtalk*
+
+# Synthesis & Physical Design runtime work directories
+synthesis/build/
+physical_design/inputs/
+physical_design/work/
+physical_design/outputs/
+physical_design/reports/
+WORK/
+alib-52/
+
+# Proprietary PDK, technology, and compiled database files
+*.lib
+*.db
+*.sdb
+*.lef
+*.tf
+*.tlup
+*.tluplus
+*.itf
+*.map
+*.ndm
+*.dlib
+*.alib
+
+# Proprietary layout, netlists, parasitics, and constraints exports
+*.gds
+*.gds2
+*.gdsii
+*.def
+*.spef
+*.spef_scenario
+*.sdf
+*.ddc
+*.dcp
+*.svf
+*.ems
+*_gate.v
+*_route.v
+*_signoff.v
+*_synth.v
+*.vg
+
+# Tool logs, project caches, and scratch files
+*.log
+icc2_output.txt
+*.xpr
+*.cache/
+*.hw/
+*.runs/
+*.ip_user_files/
+*.rst
+flex*.log
+*.pptx
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

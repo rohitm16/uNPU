@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="4" y="4" width="1192" height="712" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Title -->
+  <text x="600" y="36" text-anchor="middle" font-size="21" font-weight="700" fill="#0F172A">4×4 Weight-Stationary Systolic Array &amp; Skewing Datapath (unpu_pe_array.v)</text>
+  <text x="600" y="58" text-anchor="middle" font-size="13" fill="#475569">Unsigned 8-bit Operands (UINT8)  |  48 Flip-Flop Input Skew  |  Unsigned 20-bit Vertical Partial Sums</text>
+
+  <!-- Input Skew Section (Left) -->
+  <rect x="26" y="82" width="276" height="466" rx="10" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="164" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#14532D">Input Skewing (SKEW_EN = 1)</text>
+  <text x="164" y="124" text-anchor="middle" font-size="11.5" fill="#166534">48 Flip-Flops (0, 1, 2, 3 stages — No FIFOs)</text>
+
+  <!-- Row 0 (0 FF wire) -->
+  <text x="40" y="176" font-size="11.5" font-weight="700" fill="#0F172A">A[t][0]</text>
+  <line x1="82" y1="172" x2="366" y2="172" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="184" y="164" text-anchor="middle" font-size="10.5" fill="#166534">0-cycle delay (direct wire)</text>
+
+  <!-- Row 1 (1 FF) -->
+  <text x="40" y="268" font-size="11.5" font-weight="700" fill="#0F172A">A[t][1]</text>
+  <line x1="82" y1="264" x2="112" y2="264" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="114" y="248" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="136" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="158" y1="264" x2="366" y2="264" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="234" y="255" text-anchor="middle" font-size="10" fill="#166534">1 cyc</text>
+
+  <!-- Row 2 (2 FFs) -->
+  <text x="40" y="360" font-size="11.5" font-weight="700" fill="#0F172A">A[t][2]</text>
+  <line x1="82" y1="356" x2="112" y2="356" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="114" y="340" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="136" y="360" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="158" y1="356" x2="180" y2="356" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="182" y="340" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="204" y="360" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="226" y1="356" x2="366" y2="356" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="276" y="347" text-anchor="middle" font-size="10" fill="#166534">2 cyc</text>
+
+  <!-- Row 3 (3 FFs) -->
+  <text x="40" y="452" font-size="11.5" font-weight="700" fill="#0F172A">A[t][3]</text>
+  <line x1="82" y1="448" x2="112" y2="448" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="114" y="432" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="136" y="452" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="158" y1="448" x2="180" y2="448" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="182" y="432" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="204" y="452" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="226" y1="448" x2="248" y2="448" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="250" y="432" width="44" height="32" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="272" y="452" text-anchor="middle" font-size="11" font-weight="700" fill="#14532D">FF</text>
+  <line x1="294" y1="448" x2="366" y2="448" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="314" y="439" text-anchor="middle" font-size="10" font-weight="600" fill="#166534">3 cyc</text>
+
+  <text x="164" y="516" text-anchor="middle" font-size="11" fill="#14532D">act_col_in[31:0] = {A[t][3], A[t][2], A[t][1], A[t][0]}</text>
+  <text x="164" y="534" text-anchor="middle" font-size="10.5" fill="#475569">Sync active-high reset clears all 48 skew FFs</text>
+
+  <!-- 4x4 PE Array Boundary -->
+  <rect x="332" y="82" width="470" height="466" rx="10" fill="#F8FAFC" stroke="#1D4ED8" stroke-width="1.8"/>
+  <text x="567" y="106" text-anchor="middle" font-size="14" font-weight="700" fill="#1E3A8A">4×4 Processing Element Grid (16 Stationary PEs)</text>
+  <text x="567" y="124" text-anchor="middle" font-size="11" fill="#334155">Top partial sum psum_v[0][0..3] = 20'd0  |  Activations flow →  |  Partial sums flow ↓</text>
+
+  <!-- Column headers & top psum_in=0 arrows (x centers: 408, 514, 620, 726) -->
+  <line x1="408" y1="130" x2="408" y2="146" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+  <line x1="514" y1="130" x2="514" y2="146" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+  <line x1="620" y1="130" x2="620" y2="146" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+  <line x1="726" y1="130" x2="726" y2="146" stroke="#B45309" stroke-width="1.6" marker-end="url(#arr-amber)"/>
+
+  <!-- Row 0 PEs (y=148..200) -->
+  <rect x="368" y="148" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="408" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[0][0]</text>
+  <text x="408" y="186" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[0][0]</text>
+  <rect x="474" y="148" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="514" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[0][1]</text>
+  <text x="514" y="186" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[0][1]</text>
+  <rect x="580" y="148" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="620" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[0][2]</text>
+  <text x="620" y="186" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[0][2]</text>
+  <rect x="686" y="148" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="726" y="169" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[0][3]</text>
+  <text x="726" y="186" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[0][3]</text>
+  <line x1="448" y1="172" x2="472" y2="172" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="554" y1="172" x2="578" y2="172" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="660" y1="172" x2="684" y2="172" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Row 1 PEs (y=240..290) -->
+  <rect x="368" y="240" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="408" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[1][0]</text>
+  <text x="408" y="278" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[1][0]</text>
+  <rect x="474" y="240" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="514" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[1][1]</text>
+  <text x="514" y="278" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[1][1]</text>
+  <rect x="580" y="240" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="620" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[1][2]</text>
+  <text x="620" y="278" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[1][2]</text>
+  <rect x="686" y="240" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="726" y="261" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[1][3]</text>
+  <text x="726" y="278" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[1][3]</text>
+  <line x1="448" y1="264" x2="472" y2="264" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="554" y1="264" x2="578" y2="264" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="660" y1="264" x2="684" y2="264" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Row 2 PEs (y=332..382) -->
+  <rect x="368" y="332" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="408" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[2][0]</text>
+  <text x="408" y="370" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[2][0]</text>
+  <rect x="474" y="332" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="514" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[2][1]</text>
+  <text x="514" y="370" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[2][1]</text>
+  <rect x="580" y="332" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="620" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[2][2]</text>
+  <text x="620" y="370" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[2][2]</text>
+  <rect x="686" y="332" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="726" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[2][3]</text>
+  <text x="726" y="370" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[2][3]</text>
+  <line x1="448" y1="356" x2="472" y2="356" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="554" y1="356" x2="578" y2="356" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="660" y1="356" x2="684" y2="356" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Row 3 PEs (y=424..474) -->
+  <rect x="368" y="424" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="408" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[3][0]</text>
+  <text x="408" y="462" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[3][0]</text>
+  <rect x="474" y="424" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="514" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[3][1]</text>
+  <text x="514" y="462" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[3][1]</text>
+  <rect x="580" y="424" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="620" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[3][2]</text>
+  <text x="620" y="462" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[3][2]</text>
+  <rect x="686" y="424" width="80" height="50" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="726" y="445" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E3A8A">PE[3][3]</text>
+  <text x="726" y="462" text-anchor="middle" font-size="10.5" fill="#1E40AF">W: B[3][3]</text>
+  <line x1="448" y1="448" x2="472" y2="448" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="554" y1="448" x2="578" y2="448" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <line x1="660" y1="448" x2="684" y2="448" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+
+  <!-- Vertical 20-bit psum arrows between rows -->
+  <g stroke="#B45309" stroke-width="1.8" marker-end="url(#arr-amber)">
+    <line x1="408" y1="198" x2="408" y2="238"/>
+    <line x1="514" y1="198" x2="514" y2="238"/>
+    <line x1="620" y1="198" x2="620" y2="238"/>
+    <line x1="726" y1="198" x2="726" y2="238"/>
+
+    <line x1="408" y1="290" x2="408" y2="330"/>
+    <line x1="514" y1="290" x2="514" y2="330"/>
+    <line x1="620" y1="290" x2="620" y2="330"/>
+    <line x1="726" y1="290" x2="726" y2="330"/>
+
+    <line x1="408" y1="382" x2="408" y2="422"/>
+    <line x1="514" y1="382" x2="514" y2="422"/>
+    <line x1="620" y1="382" x2="620" y2="422"/>
+    <line x1="726" y1="382" x2="726" y2="422"/>
+
+    <!-- Bottom output to acc bank -->
+    <line x1="408" y1="474" x2="408" y2="574"/>
+    <line x1="514" y1="474" x2="514" y2="574"/>
+    <line x1="620" y1="474" x2="620" y2="574"/>
+    <line x1="726" y1="474" x2="726" y2="574"/>
+  </g>
+
+  <!-- Staggered Output Arrival Labels (clean white pills so vertical arrows remain legible) -->
+  <rect x="378" y="486" width="60" height="32" rx="4" fill="#F8FAFC" stroke="#FCD34D" stroke-width="0.8"/>
+  <text x="408" y="499" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">C[t][0]</text>
+  <text x="408" y="513" text-anchor="middle" font-size="9.5" fill="#B45309">delay: 4 cyc</text>
+
+  <rect x="484" y="486" width="60" height="32" rx="4" fill="#F8FAFC" stroke="#FCD34D" stroke-width="0.8"/>
+  <text x="514" y="499" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">C[t][1]</text>
+  <text x="514" y="513" text-anchor="middle" font-size="9.5" fill="#B45309">delay: 5 cyc</text>
+
+  <rect x="590" y="486" width="60" height="32" rx="4" fill="#F8FAFC" stroke="#FCD34D" stroke-width="0.8"/>
+  <text x="620" y="499" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">C[t][2]</text>
+  <text x="620" y="513" text-anchor="middle" font-size="9.5" fill="#B45309">delay: 6 cyc</text>
+
+  <rect x="696" y="486" width="60" height="32" rx="4" fill="#F8FAFC" stroke="#FCD34D" stroke-width="0.8"/>
+  <text x="726" y="499" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">C[t][3]</text>
+  <text x="726" y="513" text-anchor="middle" font-size="9.5" fill="#B45309">delay: 7 cyc</text>
+
+  <!-- Bottom Accumulator Bank Strip -->
+  <rect x="332" y="576" width="470" height="92" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="567" y="600" text-anchor="middle" font-size="14" font-weight="700" fill="#78350F">unpu_acc_bank — Staggered Column Capture</text>
+  <text x="567" y="620" text-anchor="middle" font-size="11.5" fill="#1E293B">Zero-extended 20b→32b in unpu_top; gated by act_valid_pipe[3..6]</text>
+  <text x="567" y="638" text-anchor="middle" font-size="11.5" fill="#92400E">col_cnt[0..3] captures arrival r into acc[col][row] → sat_u8 → pack</text>
+  <text x="567" y="656" text-anchor="middle" font-size="10.5" fill="#475569">Last element C[3][3] captured 11 posedge clk after A[0] launch (0 wait states)</text>
+
+  <!-- Processing Element Datapath Inset (Right Panel) -->
+  <rect x="830" y="82" width="344" height="586" rx="10" fill="#FFFDF7" stroke="#475569" stroke-width="1.8"/>
+  <text x="1002" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Processing Element (PE) Inset</text>
+  <text x="1002" y="128" text-anchor="middle" font-size="11.5" fill="#475569">rtl/unpu_pe_array.v (lines 208–247)</text>
+  <line x1="848" y1="140" x2="1156" y2="140" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- PE Internal Schematic -->
+  <!-- psum_in top -->
+  <text x="1058" y="164" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">psum_in[19:0]</text>
+  <line x1="1058" y1="170" x2="1058" y2="306" stroke="#B45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- weight_load & weight reg -->
+  <text x="850" y="186" font-size="11" font-weight="600" fill="#1E3A8A">weight_in[7:0]</text>
+  <text x="850" y="202" font-size="10.5" fill="#1E40AF">(when weight_load)</text>
+  <line x1="948" y1="192" x2="968" y2="192" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="970" y="170" width="66" height="44" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.6"/>
+  <text x="1003" y="190" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A8A">weight</text>
+  <text x="1003" y="204" text-anchor="middle" font-size="10" fill="#1E40AF">reg [7:0]</text>
+
+  <!-- act_in horizontal -->
+  <text x="850" y="264" font-size="11.5" font-weight="700" fill="#0F766E">act_in[7:0]</text>
+  <line x1="912" y1="260" x2="1076" y2="260" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- act_out FF right -->
+  <rect x="1078" y="242" width="54" height="36" rx="4" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="1105" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#134E4A">FF</text>
+  <line x1="1132" y1="260" x2="1160" y2="260" stroke="#0F766E" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <text x="1116" y="294" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">act_out[7:0]</text>
+
+  <!-- Multiplier circle -->
+  <polyline points="1003,214 1003,234 996,234 996,304" fill="none" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="964" y1="260" x2="964" y2="306" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arr-teal)"/>
+  <circle cx="984" cy="326" r="20" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="984" y="332" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">×</text>
+  <text x="926" y="324" text-anchor="middle" font-size="10" fill="#334155">unsigned</text>
+  <text x="926" y="336" text-anchor="middle" font-size="10" fill="#334155">8×8→16b</text>
+
+  <!-- Adder circle -->
+  <line x1="1004" y1="326" x2="1036" y2="326" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)"/>
+  <circle cx="1058" cy="326" r="20" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8"/>
+  <text x="1058" y="333" text-anchor="middle" font-size="18" font-weight="700" fill="#78350F">+</text>
+
+  <!-- psum_out FF -->
+  <line x1="1058" y1="346" x2="1058" y2="376" stroke="#B45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="1014" y="378" width="88" height="44" rx="5" fill="#FEF3C7" stroke="#D97706" stroke-width="1.6"/>
+  <text x="1058" y="398" text-anchor="middle" font-size="11" font-weight="700" fill="#78350F">psum_out</text>
+  <text x="1058" y="412" text-anchor="middle" font-size="10" fill="#92400E">reg [19:0]</text>
+  <line x1="1058" y1="422" x2="1058" y2="452" stroke="#B45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="1058" y="470" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">psum_out[19:0]</text>
+
+  <!-- PE Behavior Summary Box -->
+  <rect x="846" y="490" width="312" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="860" y="514" font-size="12" font-weight="700" fill="#0F172A">RTL Arithmetic &amp; Reset Properties</text>
+  <text x="860" y="536" font-size="11" fill="#1E293B">• Synchronous active-high reset clears</text>
+  <text x="868" y="552" font-size="11" fill="#1E293B">weight, act_out, and psum_out.</text>
+  <text x="860" y="572" font-size="11" fill="#1E293B">• Max 4×4 product sum:</text>
+  <text x="868" y="588" font-size="11" font-weight="600" fill="#14532D">4 × 255 × 255 = 260,100 (0x3F804)</text>
+  <text x="860" y="608" font-size="11" fill="#1E293B">• Fits cleanly inside 20-bit unsigned</text>
+  <text x="868" y="624" font-size="11" fill="#1E293B">psum (max 1,048,575; no overflow).</text>
+  <text x="860" y="644" font-size="10.5" fill="#64748B">• Preload: weight_load &amp;&amp; (row_sel == r)</text>
+
+  <!-- Footer -->
+  <text x="600" y="698" text-anchor="middle" font-size="11.5" fill="#64748B">Source: rtl/unpu_pe_array.v &amp; rtl/unpu_top.v — Column c exits PE[3][c] at 3 + c posedge clk after PE[0][0] samples row t</text>
+</svg>

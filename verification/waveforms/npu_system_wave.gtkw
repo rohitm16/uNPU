@@ -1,0 +1,58 @@
+[*]
+[*] GTKWave Save File — Micro-NPU Full System Execution (tb_unpu_top)
+[*] Generate npu_system_wave.vcd into verification/build/waveforms/ before opening.
+[*]
+[dumpfile] "../build/waveforms/npu_system_wave.vcd"
+[timestart] 180000
+[size] 1440 900
+-Clock & Reset
+tb_unpu_top.clk
+tb_unpu_top.rst_n
+-APB3 Host Control
+tb_unpu_top.psel
+tb_unpu_top.penable
+tb_unpu_top.pwrite
+@22
+tb_unpu_top.paddr[31:0]
+tb_unpu_top.pwdata[31:0]
+tb_unpu_top.prdata[31:0]
+@28
+tb_unpu_top.pready
+tb_unpu_top.pslverr
+-DMA FSM & SRAM Handshake
+tb_unpu_top.u_dut.u_dma_engine.cfg_start
+@22
+tb_unpu_top.u_dut.u_dma_engine.state_r[2:0]
+@28
+tb_unpu_top.u_dut.u_dma_engine.sts_busy
+tb_unpu_top.u_dut.u_dma_engine.sts_done
+tb_unpu_top.u_dut.u_dma_engine.sts_error
+tb_unpu_top.dma_valid
+tb_unpu_top.dma_ready
+@22
+tb_unpu_top.dma_addr[31:0]
+tb_unpu_top.dma_wstrb[3:0]
+tb_unpu_top.dma_rdata[31:0]
+tb_unpu_top.dma_wdata[31:0]
+-Weight & Activation Stream
+@28
+tb_unpu_top.u_dut.u_dma_engine.wgt_valid
+@22
+tb_unpu_top.u_dut.u_dma_engine.wgt_row_sel[1:0]
+tb_unpu_top.u_dut.u_dma_engine.wgt_data[31:0]
+@28
+tb_unpu_top.u_dut.u_dma_engine.act_valid
+@22
+tb_unpu_top.u_dut.u_dma_engine.act_data[31:0]
+-Accumulator Capture & Writeback
+@28
+tb_unpu_top.u_dut.psum_valid_0
+tb_unpu_top.u_dut.psum_valid_1
+tb_unpu_top.u_dut.psum_valid_2
+tb_unpu_top.u_dut.psum_valid_3
+tb_unpu_top.u_dut.u_dma_engine.cap_done
+tb_unpu_top.u_dut.u_dma_engine.drain_start
+tb_unpu_top.u_dut.u_acc_bank.result_valid
+tb_unpu_top.u_dut.u_acc_bank.result_ready
+@22
+tb_unpu_top.u_dut.u_acc_bank.result_data[31:0]

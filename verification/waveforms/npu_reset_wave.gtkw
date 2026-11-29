@@ -1,0 +1,34 @@
+[*]
+[*] GTKWave Save File — Micro-NPU Reset Propagation (tb_top_reset_propagation)
+[*] Generate npu_reset_wave.vcd into verification/build/waveforms/ before opening.
+[*]
+[dumpfile] "../build/waveforms/npu_reset_wave.vcd"
+[timestart] 0
+[size] 1440 900
+-Clock & Reset Inputs
+@28
+tb_top_reset_propagation.clk
+tb_top_reset_propagation.rst_n
+-APB3 Software Reset Trigger
+tb_top_reset_propagation.psel
+tb_top_reset_propagation.penable
+tb_top_reset_propagation.pwrite
+@22
+tb_top_reset_propagation.paddr[31:0]
+tb_top_reset_propagation.pwdata[31:0]
+-Internal Reset Propagation
+@28
+tb_top_reset_propagation.u_top.u_unpu_top.cfg_soft_rst
+tb_top_reset_propagation.u_top.u_unpu_top.reset_int
+tb_top_reset_propagation.u_top.u_unpu_top.u_pe_array.reset
+@22
+tb_top_reset_propagation.u_top.u_unpu_top.u_dma_engine.state_r[2:0]
+@28
+tb_top_reset_propagation.u_top.u_unpu_top.u_dma_engine.sts_busy
+tb_top_reset_propagation.u_top.u_unpu_top.u_dma_engine.sts_done
+-PE Array Sample State & Bottom Output
+@22
+tb_top_reset_propagation.u_top.u_unpu_top.u_pe_array.g_row[0].g_col[0].pe_inst.weight[7:0]
+tb_top_reset_propagation.u_top.u_unpu_top.u_pe_array.g_row[0].g_col[0].pe_inst.act_out[7:0]
+tb_top_reset_propagation.u_top.u_unpu_top.u_pe_array.g_row[0].g_col[0].pe_inst.psum_out[19:0]
+tb_top_reset_propagation.u_top.u_unpu_top.u_pe_array.psum_bottom_out[79:0]
